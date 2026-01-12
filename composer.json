@@ -1,0 +1,10 @@
+{
+  "name": "ducon/vehicle-expenses",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

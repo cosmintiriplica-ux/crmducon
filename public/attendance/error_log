@@ -1,0 +1,105 @@
+[28-Sep-2025 01:57:53 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 01:58:06 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 01:58:07 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 01:58:56 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 01:58:56 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:00:16 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:11:07 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:11:34 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:11:38 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:11:59 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:12:25 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:12:35 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:12:36 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:12:37 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:12:42 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:14:20 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 02:14:53 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'ducon' in /home/tuningma/crm.ducon.ro/public/attendance/index.php:15
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/public/attendance/index.php(15): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'b?*2esJ95@#Okc7...', Array)
+#1 /home/tuningma/crm.ducon.ro/public/attendance/index.php(40): pdo()
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 15
+[28-Sep-2025 03:40:03 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/public/attendance/index.php:240) in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 91
+[28-Sep-2025 03:43:35 Europe/Bucharest] PHP Parse error:  Unmatched ')' in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 6
+[28-Sep-2025 03:43:37 Europe/Bucharest] PHP Parse error:  Unmatched ')' in /home/tuningma/crm.ducon.ro/public/attendance/index.php on line 6

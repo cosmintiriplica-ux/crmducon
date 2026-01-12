@@ -1,0 +1,5 @@
+[29-Sep-2025 22:06:53 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/public/employees/../../lib/helpers.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/public/employees/employees_create.php on line 6
+[29-Sep-2025 22:06:53 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/public/employees/../../lib/helpers.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/public/employees/employees_create.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/public/employees/employees_create.php on line 6

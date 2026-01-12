@@ -1,0 +1,786 @@
+[27-Sep-2025 05:29:53 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/../config/helpers.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 3
+[27-Sep-2025 05:29:53 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/../config/helpers.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 3
+[27-Sep-2025 05:32:25 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'crm_db' in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'Qwerty@213!@#')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(92): Auth::attempt('tuningma_tuning...', 'Qwerty@213!@#')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[27-Sep-2025 05:33:40 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'crm_db' in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'Qwerty@213!@#')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(92): Auth::attempt('admin@ducon.loc...', '$2y$10$JxQpQv1m...')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[27-Sep-2025 05:48:41 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'crm_db' in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'Qwerty@213!@#')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(92): Auth::attempt('admin@ducon.loc...', 'admin123')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[27-Sep-2025 05:52:13 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'crm_db' in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'Qwerty@213!@#')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(92): Auth::attempt('admin@ducon.loc...', 'admin123')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[27-Sep-2025 05:52:20 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'tuningma_tuningma'@'localhost' to database 'crm_db' in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=loca...', 'tuningma_tuning...', 'Qwerty@213!@#')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(92): Auth::attempt('tuningma_tuning...', 'Qwerty@213!@#')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[27-Sep-2025 06:16:43 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:16:44 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:16:46 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:16:52 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:17:12 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:17:12 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:17:12 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:17:13 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:19:02 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:19:25 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:20:37 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:22:36 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:22:38 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:24:08 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:26:09 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:26:11 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 06:28:22 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting end of file in /home/tuningma/crm.ducon.ro/index.php on line 16
+[27-Sep-2025 21:35:28 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 21:35:28 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'robert.patrascu@gmail.com' for key 'uniq_emp_email' in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php:18
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php(18): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/index.php(116): EmployeeRepository->create(Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php on line 18
+[27-Sep-2025 21:35:34 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'robert.patrascu@gmail.com' for key 'uniq_emp_email' in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php:18
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php(18): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/index.php(116): EmployeeRepository->create(Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php on line 18
+[27-Sep-2025 21:35:42 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 21:35:49 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 21:36:03 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'cosmin.tiriplica@hotmail.com' for key 'uniq_emp_email' in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php:18
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php(18): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/index.php(116): EmployeeRepository->create(Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php on line 18
+[27-Sep-2025 21:36:07 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 21:36:18 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 21:42:02 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(99): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:03:56 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'cosmin.tiriplica@hotmail.com' for key 'uniq_emp_email' in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php:18
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php(18): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/index.php(116): EmployeeRepository->create(Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRepository.php on line 18
+[27-Sep-2025 22:38:46 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:38:52 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:39:00 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:39:58 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:40:04 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 32 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(32): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 22:40:17 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: e(): Argument #1 ($v) must be of type string, null given, called in /home/tuningma/crm.ducon.ro/views/employees/index.php on line 30 and defined in /home/tuningma/crm.ducon.ro/config/helpers.php:46
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/employees/index.php(30): e(NULL)
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(70): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(129): view('employees/index', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/config/helpers.php on line 46
+[27-Sep-2025 23:04:06 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\" in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 59
+[27-Sep-2025 23:09:38 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\" in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 59
+[27-Sep-2025 23:09:45 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\" in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 59
+[27-Sep-2025 23:09:56 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\" in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 59
+[27-Sep-2025 23:10:01 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\" in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 59
+[27-Sep-2025 23:22:45 Europe/Bucharest] PHP Warning:  Undefined variable $pdo in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 31
+[27-Sep-2025 23:22:45 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/tuningma/crm.ducon.ro/views/employees/create.php:31
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(70): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(26): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(166): view('employees/creat...', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 31
+[27-Sep-2025 23:59:46 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function verify_csrf() in /home/tuningma/crm.ducon.ro/index.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 19
+[28-Sep-2025 00:03:49 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function require_role() in /home/tuningma/crm.ducon.ro/index.php:147
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 147
+[28-Sep-2025 00:41:24 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tuningma/crm.ducon.ro/src/Database.php:8
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#1 /home/tuningma/crm.ducon.ro/index.php(280): Auth::attempt('admin@ducon.ro', 'Qwerty@213!@#')
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 8
+[28-Sep-2025 00:42:52 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=127....', 'root', '')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(280): Auth::attempt('admin@ducon.ro', 'Qwerty@213!@#')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[28-Sep-2025 00:42:55 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=127....', 'root', '')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(280): Auth::attempt('admin@ducon.ro', 'Qwerty@213!@#')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[28-Sep-2025 00:42:59 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in /home/tuningma/crm.ducon.ro/src/Database.php:9
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/Database.php(9): PDO->__construct('mysql:host=127....', 'root', '')
+#1 /home/tuningma/crm.ducon.ro/src/Auth.php(4): Database::pdo()
+#2 /home/tuningma/crm.ducon.ro/index.php(280): Auth::attempt('admin@ducon.ro', 'Qwerty@213!@#')
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/Database.php on line 9
+[28-Sep-2025 00:57:34 Europe/Bucharest] PHP Warning:  Undefined variable $errorMessage in /home/tuningma/crm.ducon.ro/views/employees/create.php on line 6
+[01-Oct-2025 23:25:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[01-Oct-2025 23:27:38 Europe/Bucharest] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/tuningma/crm.ducon.ro/config/helpers.php on line 9
+[01-Oct-2025 23:28:22 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[01-Oct-2025 23:29:03 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:341
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 341
+[01-Oct-2025 23:40:02 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:40:02 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:40:06 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:40:06 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:40:06 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:40:06 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:42:06 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:42:06 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:42:07 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:42:07 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:43 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:43 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:45 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:45 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:45 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:45 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:46 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:46 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:46 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:46 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:47 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:43:47 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:46:41 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:46:41 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:46:43 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[01-Oct-2025 23:46:43 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[02-Oct-2025 00:26:03 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[02-Oct-2025 00:26:03 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[02-Oct-2025 00:26:08 Europe/Bucharest] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/tuningma/crm.ducon.ro/config/helpers.php on line 9
+[02-Oct-2025 00:26:11 Europe/Bucharest] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/tuningma/crm.ducon.ro/config/helpers.php on line 9
+[02-Oct-2025 00:30:17 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/vendor/autoload.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/index.php on line 4
+[02-Oct-2025 00:30:17 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 4
+[02-Oct-2025 00:30:39 Europe/Bucharest] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/tuningma/crm.ducon.ro/config/helpers.php on line 9
+[02-Oct-2025 00:31:49 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 18
+[02-Oct-2025 00:35:59 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 00:56:42 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 00:56:48 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:341
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 341
+[02-Oct-2025 00:57:09 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 00:58:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:387
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 387
+[02-Oct-2025 00:58:51 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 01:02:12 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:341
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 341
+[02-Oct-2025 01:02:21 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 01:05:29 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 01:06:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 01:08:40 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined method Auth::requireLogin() in /home/tuningma/crm.ducon.ro/index.php:328
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 328
+[02-Oct-2025 01:09:39 Europe/Bucharest] PHP Parse error:  syntax error, unexpected end of file in /home/tuningma/crm.ducon.ro/views/employees/finance.php on line 47
+[02-Oct-2025 01:09:46 Europe/Bucharest] PHP Parse error:  syntax error, unexpected end of file in /home/tuningma/crm.ducon.ro/views/employees/finance.php on line 47
+[02-Oct-2025 01:10:08 Europe/Bucharest] PHP Parse error:  syntax error, unexpected end of file in /home/tuningma/crm.ducon.ro/views/employees/finance.php on line 47
+[02-Oct-2025 01:13:48 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`tuningma_crm_db`.`employee_payments`, CONSTRAINT `fk_ep_proj` FOREIGN KEY (`project_id`) REFERENCES `projects` (`id`) ON DELETE SET NULL) in /home/tuningma/crm.ducon.ro/index.php:403
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(403): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 403
+[02-Oct-2025 01:23:25 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/create.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[02-Oct-2025 01:23:25 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/create.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(90): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(332): view('projects/create')
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[02-Oct-2025 01:23:34 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/create.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[02-Oct-2025 01:23:34 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/create.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(90): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(332): view('projects/create')
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[02-Oct-2025 01:29:08 Europe/Bucharest] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/tuningma/crm.ducon.ro/config/helpers.php on line 9
+[02-Oct-2025 06:20:24 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'assigned_at' in 'INSERT INTO' in /home/tuningma/crm.ducon.ro/index.php:479
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(479): PDO->prepare('INSERT INTO pro...')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 479
+[02-Oct-2025 06:40:32 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php:12
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php(12): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/src/ProjectTimesheetRepository.php(22): EmployeeRateService::resolveRates(22, 3, '2026-09-13')
+#2 /home/tuningma/crm.ducon.ro/index.php(516): ProjectTimesheetRepository->create(3, 22, Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php on line 12
+[02-Oct-2025 06:43:29 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php:12
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php(12): PDOStatement->execute(Array)
+#1 /home/tuningma/crm.ducon.ro/src/ProjectTimesheetRepository.php(22): EmployeeRateService::resolveRates(21, 3, '2025-10-13')
+#2 /home/tuningma/crm.ducon.ro/index.php(516): ProjectTimesheetRepository->create(3, 21, Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/EmployeeRateService.php on line 12
+[02-Oct-2025 07:11:07 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "else" in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 626
+[02-Oct-2025 07:14:57 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 426
+[02-Oct-2025 07:15:24 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 426
+[02-Oct-2025 07:15:27 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 426
+[11-Oct-2025 17:42:29 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/expenses.php.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[11-Oct-2025 17:42:29 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/expenses.php.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(408): view('projects/expens...', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[11-Oct-2025 17:42:45 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/expenses.php.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[11-Oct-2025 17:42:45 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/expenses.php.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(408): view('projects/expens...', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[11-Oct-2025 17:44:49 Europe/Bucharest] PHP Warning:  compact(): Undefined variable $projectId in /home/tuningma/crm.ducon.ro/index.php on line 409
+[11-Oct-2025 17:44:49 Europe/Bucharest] PHP Warning:  Undefined variable $projectId in /home/tuningma/crm.ducon.ro/views/projects/expenses.php on line 46
+[11-Oct-2025 17:44:54 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:414
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(414): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 414
+[11-Oct-2025 17:44:57 Europe/Bucharest] PHP Warning:  compact(): Undefined variable $projectId in /home/tuningma/crm.ducon.ro/index.php on line 409
+[11-Oct-2025 17:44:57 Europe/Bucharest] PHP Warning:  Undefined variable $projectId in /home/tuningma/crm.ducon.ro/views/projects/expenses.php on line 46
+[11-Oct-2025 17:46:35 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:720) in /home/tuningma/crm.ducon.ro/index.php on line 729
+[11-Oct-2025 17:46:40 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[11-Oct-2025 17:46:53 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:720) in /home/tuningma/crm.ducon.ro/index.php on line 729
+[11-Oct-2025 18:07:41 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:42 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:43 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:44 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:46 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:49 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:07:50 Europe/Bucharest] PHP Parse error:  Unmatched '}' in /home/tuningma/crm.ducon.ro/index.php on line 403
+[11-Oct-2025 18:08:18 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[11-Oct-2025 18:09:36 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:720) in /home/tuningma/crm.ducon.ro/index.php on line 729
+[11-Oct-2025 18:10:21 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[11-Oct-2025 22:12:17 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 08:50:23 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 09:19:54 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 11:22:56 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 11:25:58 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver_employee_id' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 11:26:01 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver_employee_id' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 11:26:07 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.driver_employee_id' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:415
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(415): PDO->prepare('SELECT v.id, v....')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 415
+[13-Oct-2025 12:47:40 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'e.name' in 'SELECT' in /home/tuningma/crm.ducon.ro/index.php:416
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(416): PDO->prepare('\n        SELECT...')
+#1 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 416
+[13-Oct-2025 13:02:48 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:02:57 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:08:55 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:09:05 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:09:26 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:13:21 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:18:08 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:18:22 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:18:28 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:18:42 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:21:04 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:24:28 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:30:09 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:32:56 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 15
+[13-Oct-2025 13:33:01 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 15
+[13-Oct-2025 13:37:38 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 50
+[13-Oct-2025 13:37:43 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 50
+[13-Oct-2025 13:43:33 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:45:53 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:49:59 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:50:23 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 13:55:44 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:735) in /home/tuningma/crm.ducon.ro/index.php on line 744
+[13-Oct-2025 14:12:55 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:12:55 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:12:59 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:12:59 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:13:00 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:13:00 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:13:02 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:13:02 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:16:08 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:16:10 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:16:11 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:16:14 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:17:04 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:17:05 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:21:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:21:35 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:21:57 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:22:10 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:22:11 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:22:14 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to undefined function e() in /home/tuningma/crm.ducon.ro/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/tuningma/crm.ducon.ro/index.php on line 14
+[13-Oct-2025 14:22:55 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:22:55 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:22:57 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:22:57 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:24:33 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[13-Oct-2025 14:24:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 10:01:40 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting "]" in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 30
+[14-Oct-2025 10:01:46 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting "]" in /home/tuningma/crm.ducon.ro/views/projects/vehicles.php on line 30
+[14-Oct-2025 12:14:48 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:19
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/ProjectRepository.php(19): PDOStatement->execute()
+#1 /home/tuningma/crm.ducon.ro/index.php(338): ProjectRepository->all(Array, 200, 0)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php on line 19
+[14-Oct-2025 13:53:45 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:3) in /home/tuningma/crm.ducon.ro/index.php on line 735
+[14-Oct-2025 13:55:13 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:3) in /home/tuningma/crm.ducon.ro/index.php on line 735
+[14-Oct-2025 13:56:08 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:3) in /home/tuningma/crm.ducon.ro/index.php on line 736
+[14-Oct-2025 13:56:24 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:3) in /home/tuningma/crm.ducon.ro/index.php on line 735
+[14-Oct-2025 13:56:48 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:3) in /home/tuningma/crm.ducon.ro/index.php on line 735
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  compact(): Undefined variable $project in /home/tuningma/crm.ducon.ro/index.php on line 417
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Warning:  Undefined variable $employees in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:14:34 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/tuningma/crm.ducon.ro/views/projects/show.php:420
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(108): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(417): view('projects/show', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  compact(): Undefined variable $project in /home/tuningma/crm.ducon.ro/index.php on line 417
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Warning:  Undefined variable $employees in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:14:35 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/tuningma/crm.ducon.ro/views/projects/show.php:420
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(108): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(417): view('projects/show', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  compact(): Undefined variable $project in /home/tuningma/crm.ducon.ro/index.php on line 417
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 402
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  Undefined variable $project in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  Trying to access array offset on value of type null in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 404
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Warning:  Undefined variable $employees in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:14:40 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/tuningma/crm.ducon.ro/views/projects/show.php:420
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(108): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(417): view('projects/show', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 420
+[14-Oct-2025 22:28:58 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:28:59 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:29:00 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:29:02 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:29:02 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:29:07 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:29:08 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:49 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:50 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:50 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:51 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:53 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:53 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:30:54 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:32:04 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:32:08 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 22:32:08 Europe/Bucharest] PHP Parse error:  syntax error, unexpected identifier "Not" in /home/tuningma/crm.ducon.ro/index.php on line 815
+[14-Oct-2025 23:20:29 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:29 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:30 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:30 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:33 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:33 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:41 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/index.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:20:41 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/index.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(339): view('projects/index', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[14-Oct-2025 23:40:05 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:19
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/ProjectRepository.php(19): PDOStatement->execute()
+#1 /home/tuningma/crm.ducon.ro/index.php(338): ProjectRepository->all(Array, 200, 0)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php on line 19
+[14-Oct-2025 23:43:20 Europe/Bucharest] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php:19
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/src/ProjectRepository.php(19): PDOStatement->execute()
+#1 /home/tuningma/crm.ducon.ro/index.php(338): ProjectRepository->all(Array, 200, 0)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/src/ProjectRepository.php on line 19
+[15-Oct-2025 15:12:26 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/show.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[15-Oct-2025 15:12:28 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/show.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[20-Oct-2025 17:56:24 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting "]" in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 514
+[20-Oct-2025 17:56:26 Europe/Bucharest] PHP Parse error:  syntax error, unexpected token "\", expecting "]" in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 514
+[21-Oct-2025 23:16:20 Europe/Bucharest] PHP Warning:  require(/home/tuningma/crm.ducon.ro/views/projects/show.php): Failed to open stream: No such file or directory in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[21-Oct-2025 23:16:20 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/show.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[21-Oct-2025 23:17:39 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Failed opening required '/home/tuningma/crm.ducon.ro/views/projects/show.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/tuningma/crm.ducon.ro/views/layout.php:108
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/index.php(101): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#2 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/layout.php on line 108
+[22-Oct-2025 01:02:33 Europe/Bucharest] PHP Warning:  Undefined variable $employee in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 574
+[22-Oct-2025 10:29:59 Europe/Bucharest] PHP Parse error:  syntax error, unexpected variable "$_SESSION" in /home/tuningma/crm.ducon.ro/index.php on line 1375
+[22-Oct-2025 10:29:59 Europe/Bucharest] PHP Parse error:  syntax error, unexpected variable "$_SESSION" in /home/tuningma/crm.ducon.ro/index.php on line 1375
+[23-Oct-2025 08:36:18 Europe/Bucharest] PHP Warning:  Undefined variable $totalHr in /home/tuningma/crm.ducon.ro/index.php on line 1372
+[23-Oct-2025 08:36:18 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:1372) in /home/tuningma/crm.ducon.ro/index.php on line 1376
+[23-Oct-2025 08:36:20 Europe/Bucharest] PHP Warning:  Undefined variable $totalHr in /home/tuningma/crm.ducon.ro/index.php on line 1372
+[23-Oct-2025 08:36:20 Europe/Bucharest] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/tuningma/crm.ducon.ro/index.php:1372) in /home/tuningma/crm.ducon.ro/index.php on line 1376
+[23-Oct-2025 13:49:36 Europe/Bucharest] PHP Warning:  Undefined variable $pdo in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 403
+[23-Oct-2025 13:49:36 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/tuningma/crm.ducon.ro/views/projects/show.php:403
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(108): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 403
+[23-Oct-2025 13:50:08 Europe/Bucharest] PHP Warning:  Undefined variable $pdo in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 403
+[23-Oct-2025 13:50:08 Europe/Bucharest] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/tuningma/crm.ducon.ro/views/projects/show.php:403
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/layout.php(108): require()
+#1 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#3 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 403
+[23-Oct-2025 13:50:41 Europe/Bucharest] PHP Fatal error:  Uncaught TypeError: PDOStatement::fetch(): Argument #1 ($mode) must be of type int, PDO given in /home/tuningma/crm.ducon.ro/views/projects/show.php:405
+Stack trace:
+#0 /home/tuningma/crm.ducon.ro/views/projects/show.php(405): PDOStatement->fetch(Object(PDO))
+#1 /home/tuningma/crm.ducon.ro/views/layout.php(108): require('/home/tuningma/...')
+#2 /home/tuningma/crm.ducon.ro/index.php(101): require('/home/tuningma/...')
+#3 /home/tuningma/crm.ducon.ro/index.php(508): view('projects/show', Array)
+#4 {main}
+  thrown in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 405
+[23-Oct-2025 13:52:36 Europe/Bucharest] PHP Warning:  Undefined array key "total_hr" in /home/tuningma/crm.ducon.ro/views/projects/show.php on line 405
